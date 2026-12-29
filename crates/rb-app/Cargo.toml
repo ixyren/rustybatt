@@ -1,0 +1,18 @@
+[package]
+name = "rb-app"
+version.workspace = true
+edition.workspace = true
+
+[[bin]]
+name = "RustyBatt"
+path = "src/main.rs"
+
+[dependencies]
+anyhow.workspace = true
+rb-core = { path = "../rb-core" }
+rb-icons = { path = "../rb-icons" }
+rb-audio = { path = "../rb-audio" }
+rb-telemetry = { path = "../rb-telemetry" }
+rb-dock = { path = "../rb-dock" }
+windows.workspace = true
+windows-core.workspace = true

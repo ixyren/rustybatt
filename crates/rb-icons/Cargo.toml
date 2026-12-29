@@ -1,0 +1,11 @@
+[package]
+name = "rb-icons"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+rb-core = { path = "../rb-core" }
+tiny-skia.workspace = true
+ab_glyph.workspace = true
+png.workspace = true
+windows.workspace = true

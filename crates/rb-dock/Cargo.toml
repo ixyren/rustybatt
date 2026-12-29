@@ -1,0 +1,14 @@
+[package]
+name = "rb-dock"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+anyhow.workspace = true
+rb-core = { path = "../rb-core" }
+rb-icons = { path = "../rb-icons" }
+windows.workspace = true
+windows-core.workspace = true
+
+[dev-dependencies]
+png.workspace = true

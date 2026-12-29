@@ -1,0 +1,8 @@
+[package]
+name = "rb-audio"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+rb-core = { path = "../rb-core" }
+windows.workspace = true

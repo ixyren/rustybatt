@@ -1,0 +1,16 @@
+[package]
+name = "rb-setup"
+version.workspace = true
+edition.workspace = true
+
+[[bin]]
+name = "RustyBatt-Setup"
+path = "src/main.rs"
+
+[dependencies]
+anyhow.workspace = true
+rb-core = { path = "../rb-core" }
+rb-icons = { path = "../rb-icons" }
+rb-dock = { path = "../rb-dock" }
+windows.workspace = true
+windows-core.workspace = true

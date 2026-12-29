@@ -1,0 +1,9 @@
+[package]
+name = "rb-telemetry"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+rb-core = { path = "../rb-core" }
+windows.workspace = true
+windows-core.workspace = true
